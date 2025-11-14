@@ -2,13 +2,13 @@
     width: 350px;
     border-radius: 25px;
     overflow: hidden;
-    background: #ffffff;
+    background: white;
 }
 
 .profile-img {
     height: 260px;
     width: 100%;
-    object-fit: cover; /* Recorta y mantiene proporciones */
+    object-fit: cover; 
 }
 
 .card-title {
