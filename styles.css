@@ -1,0 +1,20 @@
+.profile-card {
+    width: 350px;
+    border-radius: 25px;
+    overflow: hidden;
+    background: #ffffff;
+}
+
+.profile-img {
+    height: 260px;
+    width: 100%;
+    object-fit: cover; /* Recorta y mantiene proporciones */
+}
+
+.card-title {
+    font-size: 1.3rem;
+}
+
+.profile-card p {
+    font-size: 0.95rem;
+}
